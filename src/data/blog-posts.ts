@@ -110,6 +110,7 @@ import leaseToOwnRentToOwn from "./lease-to-own-rent-to-own";
 
 import howToBuildAGreenhouse from "./how-to-build-a-greenhouse";
 import portableGarageSideEntryPlanning from "./portable-garage-side-entry-planning";
+import forSaleGardenSheds from "./for-sale-garden-sheds";
 
 export interface BlogPost {
   slug: string;
@@ -2660,6 +2661,7 @@ schema: {
   t111VsLpSmartsideWoodShedSiding,
   howToBuildAGreenhouse,
   portableGarageSideEntryPlanning,
+  forSaleGardenSheds,
 ];
 
 export default blogPosts;
