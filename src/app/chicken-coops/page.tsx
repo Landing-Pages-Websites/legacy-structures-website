@@ -9,6 +9,7 @@ import PageHero from "@/components/PageHero";
 import FadeIn from "@/components/FadeIn";
 import ProductSchema from "@/components/ProductSchema";
 import { siteAssets } from "@/lib/site-assets";
+import { BRAND } from "@/lib/constants";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
@@ -148,7 +149,7 @@ export default function ChickenCoopsPage() {
               <li><strong>Access:</strong> A 3-foot barn door on the end supports routine access, and a small chicken door can connect the coop to a fenced yard or run.</li>
             </ul>
             <p className="text-[#5a6c7e] leading-relaxed">
-              <strong>Need help matching a width and length to your flock plan? Call Legacy Structures at 518-544-2889 for a local chicken coop quote and ask about delivery, site preparation, and available options.</strong>
+              <strong>Need help matching a width and length to your flock plan? Call Legacy Structures at <a href={`tel:${BRAND.phoneTel}`} className="text-[#c0392b] underline">{BRAND.phone}</a> for a local chicken coop quote and ask about delivery, site preparation, and available options.</strong>
             </p>
           </section>
         </FadeIn>
