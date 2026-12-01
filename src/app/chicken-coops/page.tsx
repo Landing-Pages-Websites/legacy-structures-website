@@ -9,6 +9,7 @@ import PageHero from "@/components/PageHero";
 import FadeIn from "@/components/FadeIn";
 import ProductSchema from "@/components/ProductSchema";
 import { siteAssets } from "@/lib/site-assets";
+import { BRAND } from "@/lib/constants";
 import { createPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = createPageMetadata({
@@ -105,6 +106,52 @@ export default function ChickenCoopsPage() {
             ]}
           />
         </div>
+        </FadeIn>
+
+        <FadeIn>
+          <section className="mb-10">
+            <h2 className="text-[#1a3a5c] text-2xl font-bold mb-3">
+              Choose a Chicken Coop Size and Feature Set
+            </h2>
+            <p className="text-[#5a6c7e] leading-relaxed mb-4">
+              Start with your current flock, any birds you may add, and the space you need for roosts, nesting boxes, feeders, waterers, and a person to clean. The right footprint depends on your flock and daily routine, so use the sizes below as a starting point and ask our local team about the layout that fits your property.
+            </p>
+            <div className="overflow-x-auto mb-6">
+              <table className="w-full text-left text-[#5a6c7e]">
+                <thead>
+                  <tr className="border-b-2 border-[#1a3a5c]">
+                    <th scope="col" className="p-3 font-bold">Width</th>
+                    <th scope="col" className="p-3 font-bold">Available lengths</th>
+                    <th scope="col" className="p-3 font-bold">How to compare the footprint</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-[#d9e0e6]">
+                    <td className="p-3 align-top"><strong>6 feet wide</strong></td>
+                    <td className="p-3 align-top">6x8, 6x10, 6x12</td>
+                    <td className="p-3 align-top">Consider this width when your site is more limited or your flock plan is more compact. Confirm the interior arrangement and future flock plans before choosing a length.</td>
+                  </tr>
+                  <tr>
+                    <td className="p-3 align-top"><strong>8 feet wide</strong></td>
+                    <td className="p-3 align-top">8x8, 8x10, 8x12</td>
+                    <td className="p-3 align-top">Consider this width when you want more room to arrange roosts, nesting boxes, feeders, and waterers. Ask the local team which layout and length fit your intended flock.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <h3 className="text-[#1a3a5c] text-xl font-bold mb-3">
+              Features to plan around
+            </h3>
+            <ul className="list-disc pl-6 text-[#5a6c7e] leading-relaxed mb-6">
+              <li><strong>Nesting:</strong> Each coop includes six raised nesting boxes with an exterior hatch for convenient egg collection.</li>
+              <li><strong>Roosting:</strong> A roosting ladder is included. Plan roost placement around airflow, access, and your daily cleaning route.</li>
+              <li><strong>Ventilation:</strong> Two 24&quot; x 27&quot; single-pane windows provide fresh air and ventilation. Site and climate matter, so ask about options or modifications for your property.</li>
+              <li><strong>Access:</strong> A 3-foot barn door on the end supports routine access, and a small chicken door can connect the coop to a fenced yard or run.</li>
+            </ul>
+            <p className="text-[#5a6c7e] leading-relaxed">
+              <strong>Need help matching a width and length to your flock plan? Call Legacy Structures at <a href={`tel:${BRAND.phoneTel}`} className="text-[#c0392b] underline">{BRAND.phone}</a> for a local chicken coop quote and ask about delivery, site preparation, and available options.</strong>
+            </p>
+          </section>
         </FadeIn>
 
         <DisclaimerText />
