@@ -48,6 +48,39 @@ const DELUXE_CABIN_SIZES = [
   { label: "16' WIDE", sizes: ["16x24", "16x28", "16x32", "16x36", "16x40"] },
 ];
 
+const portableCabinFaqs = [
+  {
+    question: "What can I use a portable cabin for?",
+    answer:
+      "Our pre-fab cabins can be used as a hunting cabin, home office, “she-shed,” “man-cave,” or even a tiny home. Legacy Structures does not sell tiny homes, but several customers have finished out cabins for their needs pursuant to local building codes.",
+  },
+  {
+    question: "What sizes are available for portable cabins?",
+    answer:
+      "Our cabins start as small as 8ft x 10ft and come as big as 16ft x 40ft, depending on location and model. Available sizes vary by cabin style.",
+  },
+  {
+    question: "What is the difference between a Utility and Lofted cabin?",
+    answer:
+      "The Utility version provides 8ft sidewalls. The Lofted version provides built-in overhead lofted storage. Both versions are available across the cabin styles shown on this page, subject to size and location availability.",
+  },
+  {
+    question: "Can I customize a portable cabin?",
+    answer:
+      "Cabin features vary by model. Side Porch Cabins include a 4ft x 8ft porch and allow the 2ft x 3ft windows to be placed where you like. Playhouse Cabins include a 4ft porch, a house-style walk-in door, and three 2ft x 3ft windows. Deluxe Cabins include up to an 8ft porch, three bay windows, and a house-style walk-in door.",
+  },
+  {
+    question: "How is portable cabin delivery planned?",
+    answer:
+      "Legacy Structures offers free delivery within 30 miles of Hudson Falls for qualifying orders; locations farther away may have an additional delivery charge. Before ordering, confirm the building location, access for the delivery team, local zoning or permit requirements, and any site preparation your property needs. Availability, delivery pricing, and model specifications can vary by location.",
+  },
+  {
+    question: "How do I request a portable cabin quote?",
+    answer:
+      "Request a free cabin quote to discuss styles, size, delivery, and current availability. Call 518-544-2889 or use the quote form on this page.",
+  },
+];
+
 const productSchema = {
   "@context": "https://schema.org",
   "@graph": [
@@ -132,12 +165,30 @@ const productSchema = {
   ]
 };
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.legacystructuresusa.com/portable-cabins",
+  "mainEntity": portableCabinFaqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer,
+    },
+  })),
+};
+
 export default function PortableCabinsPage() {
   return (
     <div>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <PageHero
         title="Portable Cabins"
@@ -309,6 +360,20 @@ export default function PortableCabinsPage() {
             <p className="text-[#5a6c7e] leading-relaxed mb-4">
               <strong>Ready to compare portable cabins for sale near you?</strong> Request your free cabin quote to discuss styles, size, delivery, and current availability. Call <a href={`tel:${BRAND.phoneTel}`} className="text-[#c0392b] underline">{BRAND.phone}</a> or use the <a href="#pricing-form" className="text-[#c0392b] underline">quote form on this page</a>.
             </p>
+          </section>
+        </FadeIn>
+
+        <FadeIn>
+          <section className="border-b-[3px] border-[#1a3a5c] pb-10 mb-10" aria-labelledby="portable-cabins-faq-heading">
+            <h2 id="portable-cabins-faq-heading" className="page-content-heading">Frequently Asked Questions</h2>
+            <div className="space-y-4">
+              {portableCabinFaqs.map((faq) => (
+                <details key={faq.question} className="border border-gray-200 p-4">
+                  <summary className="cursor-pointer font-bold text-[#1a3a5c]">{faq.question}</summary>
+                  <p className="mt-3 text-[#5a6c7e] leading-relaxed">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
           </section>
         </FadeIn>
 
