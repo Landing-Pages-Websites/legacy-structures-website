@@ -2670,3 +2670,4 @@ schema: {
 ];
 
 export default blogPosts 
+;
