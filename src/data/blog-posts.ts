@@ -1,4 +1,4 @@
-import garageConstructionCost from "./garage-construction-cost";
+
 import bestPortableChickenCoops from "./best-portable-chicken-coops";
 import bestLoftedBarnDesigns from "./best-lofted-barn-designs";
 import miniCabinForBackyard from "./mini-cabin-for-backyard";
