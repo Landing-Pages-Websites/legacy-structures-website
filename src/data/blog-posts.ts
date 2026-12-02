@@ -1,4 +1,5 @@
-import garageConstructionCost from "./garage-construction-cost";\nimport bestPortableChickenCoops from "./best-portable-chicken-coops";
+import garageConstructionCost from "./garage-construction-cost";
+import bestPortableChickenCoops from "./best-portable-chicken-coops";
 import bestLoftedBarnDesigns from "./best-lofted-barn-designs";
 import miniCabinForBackyard from "./mini-cabin-for-backyard";
 import storageShedElectricalPlanning from "./storage-shed-electrical-planning";
@@ -2668,4 +2669,4 @@ schema: {
   howToBuildAStorageShed,
 ];
 
-export default blogPosts  garageConstructionCost,\n;
+export default blogPosts 
