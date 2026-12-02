@@ -1,3 +1,4 @@
+
 import bestPortableChickenCoops from "./best-portable-chicken-coops";
 import bestLoftedBarnDesigns from "./best-lofted-barn-designs";
 import miniCabinForBackyard from "./mini-cabin-for-backyard";
@@ -110,6 +111,7 @@ import leaseToOwnRentToOwn from "./lease-to-own-rent-to-own";
 
 import howToBuildAGreenhouse from "./how-to-build-a-greenhouse";
 import portableGarageSideEntryPlanning from "./portable-garage-side-entry-planning";
+import garageConstructionCost from "./garage-construction-cost";
 import forSaleGardenSheds from "./for-sale-garden-sheds";
 import howToBuildAStorageShed from "./how-to-build-a-storage-shed";
 
@@ -2662,8 +2664,10 @@ schema: {
   t111VsLpSmartsideWoodShedSiding,
   howToBuildAGreenhouse,
   portableGarageSideEntryPlanning,
+  garageConstructionCost,
   forSaleGardenSheds,
   howToBuildAStorageShed,
 ];
 
-export default blogPosts;
+export default blogPosts 
+;
