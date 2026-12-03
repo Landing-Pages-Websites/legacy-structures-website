@@ -113,6 +113,7 @@ import howToBuildAGreenhouse from "./how-to-build-a-greenhouse";
 import portableGarageSideEntryPlanning from "./portable-garage-side-entry-planning";
 import garageConstructionCost from "./garage-construction-cost";
 import forSaleGardenSheds from "./for-sale-garden-sheds";
+import rentToOwnContract from "./rent-to-own-contract";
 import howToBuildAStorageShed from "./how-to-build-a-storage-shed";
 
 export interface BlogPost {
@@ -2666,6 +2667,7 @@ schema: {
   portableGarageSideEntryPlanning,
   garageConstructionCost,
   forSaleGardenSheds,
+  rentToOwnContract,
   howToBuildAStorageShed,
 ];
 
