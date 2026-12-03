@@ -190,6 +190,70 @@ export default function AFramesPage() {
           </div>
         </FadeIn>
 
+        {/* Option Comparison */}
+        <FadeIn>
+          <div className="border-b-[3px] border-[#1a3a5c] pb-10 mb-10">
+            <h2 className="page-content-heading">Compare A-Frame Options</h2>
+            <p className="text-[#5a6c7e] leading-relaxed mb-8">
+              Choose the A-frame path that fits how you plan to use the building. Both options are
+              pre-built and delivered to your property. Start with an unfinished shell for a
+              recreational getaway you want to finish yourself, or choose a fully finished turnkey
+              unit for a cabin that is ready for move-in planning.
+            </p>
+
+            <div className="overflow-x-auto mb-10">
+              <table className="w-full min-w-[760px] border-collapse text-left text-[#5a6c7e]">
+                <caption className="sr-only">A-Frame shell and turnkey option comparison</caption>
+                <thead>
+                  <tr className="border-b-2 border-[#1a3a5c] text-[#1a3a5c]">
+                    <th scope="col" className="p-3 font-bold">Option</th>
+                    <th scope="col" className="p-3 font-bold">Best fit</th>
+                    <th scope="col" className="p-3 font-bold">What it includes</th>
+                    <th scope="col" className="p-3 font-bold">Finish path</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-[#d9dee3] align-top">
+                    <th scope="row" className="p-3 font-bold text-[#1a3a5c]">Unfinished Shell</th>
+                    <td className="p-3">A weekend retreat, backyard studio, or other recreational space you want to customize.</td>
+                    <td className="p-3">Structure, roof, windows and doors, plus a premium white pine exterior.</td>
+                    <td className="p-3">Ready for your interior finishing.</td>
+                  </tr>
+                  <tr className="align-top">
+                    <th scope="row" className="p-3 font-bold text-[#1a3a5c]">Fully Finished Turnkey A-Frame Cabin</th>
+                    <td className="p-3">A cabin-style getaway that should arrive ready for the final setup.</td>
+                    <td className="p-3">Everything in the shell, plus a full insulation package, tongue and groove pine interior walls, a turnkey electrical package, plumbing rough-in available, and climate control options.</td>
+                    <td className="p-3">Move-in ready on delivery day.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 className="text-2xl font-bold text-[#1a3a5c] mb-3">Sizes and Customization</h3>
+            <p className="text-[#5a6c7e] leading-relaxed mb-8">
+              Popular sizes include 12×20 and 12×24. Custom sizes are available up to 14×40. Ask
+              about premium white pine siding, 6-inch tongue and groove or 10-inch board and batten,
+              tongue and groove pine interior finishes, full insulation packages, side or reverse
+              dormers, and porch packages.
+            </p>
+
+            <h3 className="text-2xl font-bold text-[#1a3a5c] mb-3">Plan Delivery Before You Order</h3>
+            <p className="text-[#5a6c7e] leading-relaxed mb-8">
+              These are pre-built buildings delivered directly to your property. Delivery
+              availability and pricing vary by location, and prices do not include delivery, site
+              preparation, or applicable taxes. Local building codes and zoning regulations apply,
+              so obtain any required permits before placing an order.
+            </p>
+
+            <h3 className="text-2xl font-bold text-[#1a3a5c] mb-3">Ready to Compare Options?</h3>
+            <p className="text-[#5a6c7e] leading-relaxed">
+              Use the FREE A-Frame Quote form above, or call{" "}
+              <a href="tel:5185442889" className="font-bold text-[#c0392b] underline">518-544-2889</a>
+              {" "}to discuss your A-Frame project.
+            </p>
+          </div>
+        </FadeIn>
+
         {/* Package Configurations */}
         <FadeIn>
           <h2 className="page-content-heading">Package Configurations</h2>
