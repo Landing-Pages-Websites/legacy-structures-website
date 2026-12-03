@@ -22,6 +22,48 @@ export const metadata: Metadata = createPageMetadata({
 const BASE_URL =
   "https://legacystructuresusa.com/wp-content/themes/barndealer/assets/images";
 
+const greenhouseFaqs = [
+  {
+    question: "What greenhouse sizes are available?",
+    answer:
+      "Legacy Structures lists 8x12 and 8x16 greenhouse sizes. Tell us which size you are considering when you request a quote.",
+  },
+  {
+    question: "Are greenhouses delivered assembled?",
+    answer:
+      "Yes. Greenhouses are delivered fully assembled, so you do not have to build the structure from a kit. Delivery availability and pricing vary by location.",
+  },
+  {
+    question: "Can the greenhouse be leveled on site?",
+    answer:
+      "Legacy Structures levels the greenhouse on-site up to 2 feet. When requesting a quote, share the slope of the site and access details that could affect delivery, site preparation, or placement.",
+  },
+  {
+    question: "How does greenhouse ventilation work?",
+    answer:
+      "Each greenhouse includes a vented louvre door with an automatic opener that adjusts as temperatures rise. Plant-care and climate needs still vary by season.",
+  },
+  {
+    question: "What should I plan before greenhouse installation?",
+    answer:
+      "Choose a firm, accessible area with room for the greenhouse, delivery equipment, and the door to open fully. Consider sunlight, drainage, and the route from the road to the placement area. Check local building codes and zoning rules before ordering because permit requirements depend on the property and structure.",
+  },
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "url": "https://www.legacystructuresusa.com/greenhouses",
+  "mainEntity": greenhouseFaqs.map((faq) => ({
+    "@type": "Question",
+    "name": faq.question,
+    "acceptedAnswer": {
+      "@type": "Answer",
+      "text": faq.answer,
+    },
+  })),
+};
+
 export default function GreenhousesPage() {
   return (
     <div>
@@ -130,6 +172,24 @@ export default function GreenhousesPage() {
           </section>
         </FadeIn>
 
+        <FadeIn>
+          <section className="mb-10" aria-labelledby="greenhouses-faq-heading">
+            <h2 id="greenhouses-faq-heading" className="page-content-heading">
+              Frequently asked questions
+            </h2>
+            <div className="space-y-6">
+              {greenhouseFaqs.map((faq) => (
+                <div key={faq.question}>
+                  <h3 className="text-[#1a3a5c] text-2xl font-bold mb-3">
+                    {faq.question}
+                  </h3>
+                  <p className="text-[#5a6c7e] leading-relaxed">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        </FadeIn>
+
         {/* Greenhouses */}
         <FadeIn>
         <div className="border-b-[3px] border-[#1a3a5c] pb-10 mb-10">
@@ -149,6 +209,10 @@ export default function GreenhousesPage() {
         <DesignerCTA />
         <PricingGuideSection />
       </div>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       <ProductSchema
         name="Greenhouses"
         description="Year-round growing in climate-controlled greenhouses with clear polycarbonate roof, auto vent opener, and LP Smart Siding. Sizes: 8x12 and 8x16."
