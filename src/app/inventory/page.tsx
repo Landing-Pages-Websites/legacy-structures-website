@@ -685,6 +685,45 @@ export default function InventoryPage() {
           Current Storage Buildings for Sale in Hudson Falls
         </h1>
 
+        <section
+          style={{
+            maxWidth: "1150px",
+            margin: "0 auto 24px",
+            padding: "0 20px",
+            fontFamily: "Roboto, sans-serif",
+          }}
+        >
+          <h2
+            style={{
+              color: "#1a3a5c",
+              fontSize: "28px",
+              margin: "0 0 12px",
+            }}
+          >
+            How to compare inventory listings
+          </h2>
+          <p>
+            Looking for a storage shed, barn, garage, or other portable building? Use the details on each listing to compare the buildings currently available in Hudson Falls.
+          </p>
+          <ul>
+            <li>
+              <strong>Cash Price:</strong> The amount shown for a cash purchase. If a listing shows a sale price, compare that current price with the regular cash price and confirm applicable tax or terms with Legacy Structures.
+            </li>
+            <li>
+              <strong>Rent-to-Own:</strong> Review the displayed 36-month and 48-month RTO payments. A lower monthly payment can mean a longer term, so ask about the total cost and terms before choosing an option.
+            </li>
+            <li>
+              <strong>Inventory number:</strong> Note the Inv # for the specific building you want. It helps Legacy Structures identify the exact model, size, colors, and pricing when you ask a question.
+            </li>
+            <li>
+              <strong>Want This Building?:</strong> Select this button on the listing you want and complete the pre-filled contact form so Legacy Structures can confirm availability and discuss delivery and next steps.
+            </li>
+          </ul>
+          <p>
+            You can also open a building&apos;s model page to review more details or use the filters to narrow the inventory by size, model, color, or condition.
+          </p>
+        </section>
+
         {/* Filter Toggle */}
         <div style={{ maxWidth: "1150px", margin: "0 auto", padding: "0 20px" }}>
           <button
