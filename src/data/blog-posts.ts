@@ -1,3 +1,4 @@
+import cabinShedsForSale from "./cabin-sheds-for-sale";
 
 import bestPortableChickenCoops from "./best-portable-chicken-coops";
 import bestLoftedBarnDesigns from "./best-lofted-barn-designs";
@@ -2669,6 +2670,7 @@ schema: {
   forSaleGardenSheds,
   rentToOwnContract,
   howToBuildAStorageShed,
+  cabinShedsForSale,
 ];
 
 export default blogPosts 
