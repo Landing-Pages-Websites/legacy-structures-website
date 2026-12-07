@@ -170,7 +170,7 @@ export default async function BlogPostPage({ params }: Props) {
               fontFamily: "Georgia, serif",
             }}
           >
-            {post.description}
+            {post.heroDescription ?? post.description}
           </p>
           <div
             aria-hidden="true"
