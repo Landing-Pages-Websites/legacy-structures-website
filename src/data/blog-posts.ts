@@ -122,6 +122,7 @@ export interface BlogPost {
   title: string;
   metaTitle: string;
   description: string;
+  heroDescription?: string;
   image: string;
   imageAlt: string;
   date: string;
@@ -617,6 +618,8 @@ const blogPosts: BlogPost[] = [
     metaTitle: "Utility Shed Sizing Guide: Find the Right Storage Shed Size",
     description:
       "Get a free Utility Shed Sizing Guide from Legacy Structures. Compare 8x8 to 16x40 sizes with cash and rent-to-own pricing. Call 518-544-2889 or design yours...",
+    heroDescription:
+      "Plan your shed size around the equipment and activities you need to support. Use the table below to compare common footprints, then use the 3D Shed Builder or call 518-544-2889 for current pricing and a custom quote.",
     image: "/images/blog/utility-shed-sizing-hero.webp",
     imageAlt: "A spacious backyard utility shed with wooden siding and double barn doors open showing organized lawn equipment inside",
     date: "2026-07-13",
