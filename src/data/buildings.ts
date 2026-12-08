@@ -26,6 +26,7 @@ const GENERIC_PRODUCT_IMAGE_NAMES = [
   "lofted-barn-product-pg.png",
   "utility-shed.png",
   "utility-dormer.png",
+  "single-slope.png",
   "BYO-Greenhouses.png",
 ];
 
