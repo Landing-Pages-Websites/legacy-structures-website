@@ -297,6 +297,45 @@ export default async function BuildingPage({
         </h1>
       </div>
 
+      {building.slug === "single-slope" && (
+        <section
+          aria-labelledby="single-slope-inventory-summary"
+          style={{
+            maxWidth: "1150px",
+            margin: "0 auto",
+            padding: "32px 20px 0",
+          }}
+        >
+          <h2
+            id="single-slope-inventory-summary"
+            style={{
+              fontFamily: "var(--font-poppins), sans-serif",
+              color: NAVY,
+              fontSize: "28px",
+              fontWeight: 700,
+              margin: "0 0 12px 0",
+              lineHeight: 1.2,
+            }}
+          >
+            10 x 12 Single Slope Building
+          </h2>
+          <p style={{ lineHeight: 1.6, color: "#333", margin: "0 0 16px 0" }}>
+            This Single Slope building measures 10 x 12 and is identified as inventory #WSS-70467-1012-072623-C.
+          </p>
+          <p style={{ lineHeight: 1.6, color: "#333", margin: "0 0 16px 0" }}>
+            Its lean-to roof design can work well when the building is positioned with its back against a tree line or property boundary, helping it fit naturally into the landscape. Optional horizontal windows are available for this model.
+          </p>
+          <p style={{ lineHeight: 1.6, color: "#333", margin: "0 0 8px 0" }}>
+            <strong>Want to ask about this specific building?</strong>
+          </p>
+          <p style={{ lineHeight: 1.6, margin: 0 }}>
+            <a href="/contact-us?model=Single%20Slope&size=10%20x%2012&inv=WSS-70467-1012-072623-C">
+              Ask about this 10 x 12 building
+            </a>
+          </p>
+        </section>
+      )}
+
       {/* Main content - image + details card */}
       <div
         style={{
