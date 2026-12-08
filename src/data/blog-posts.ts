@@ -116,6 +116,7 @@ import garageConstructionCost from "./garage-construction-cost";
 import forSaleGardenSheds from "./for-sale-garden-sheds";
 import rentToOwnContract from "./rent-to-own-contract";
 import howToBuildAStorageShed from "./how-to-build-a-storage-shed";
+import doItYourselfStorageShed from "./do-it-yourself-storage-shed";
 
 export interface BlogPost {
   slug: string;
@@ -2674,6 +2675,7 @@ schema: {
   rentToOwnContract,
   howToBuildAStorageShed,
   cabinShedsForSale,
+  doItYourselfStorageShed,
 ];
 
 export default blogPosts 
