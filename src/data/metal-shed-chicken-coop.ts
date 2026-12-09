@@ -120,6 +120,21 @@ At first glance, converting a metal shed seems like a budget-friendly choice, es
 ### The Advantage of Starting with a Quality Shed
 
 If you decide the DIY conversion route is for you, the quality of the shed you start with will make all the difference. A flimsy, rusted shed will cause constant headaches, from leaks to structural weakness. Starting with a durable, well-constructed [storage shed](https://legacystructuresusa.com/storage-sheds/) provides a solid and secure foundation for your project. A quality building is easier to modify, better at keeping predators out, and will stand up to the elements for much longer. Investing in a better shed upfront means less work and worry down the road, ensuring the final coop is a safe, comfortable, and lasting home for your chickens. A structure that comes with a [5-year warranty](https://backyardoutfittersusa.com/warranty-and-guarantee/) is a good sign you're starting with a solid base.
+## Metal Shed Chicken Coop Conversion Checklist
+
+Use this five-step check before moving chickens into a converted metal shed. If any answer is no, finish the work before the flock moves in.
+
+1. **Plan airflow before you close the walls.** Provide high vents or windows on opposite sides for cross-ventilation. Keep openings covered with 1/2-inch hardware cloth, and make sure warm, moist air can escape without creating a direct draft across roosts.
+
+2. **Insulate and manage temperature.** Add insulation to metal walls and ceiling, then plan shade and summer airflow. Check the coop on hot and cold days so the interior stays dry, comfortable, and free of condensation.
+
+3. **Block predators at every opening.** Inspect doors, windows, vents, panel seams, and the base. Fasten 1/2-inch hardware cloth with screws and washers, use a two-step latch, and add a buried or ground-level wire apron where digging predators could get underneath.
+
+4. **Add nesting and roosting areas.** Install stable roosts and enough nesting boxes for the flock, keep them dry and easy to clean, and provide a floor and bedding system that drains well and can be spot-cleaned.
+
+5. **Decide whether a purpose-built coop fits better.** A metal shed conversion may make sense if you already have a sound structure, time, and materials for the modifications. If you want ventilation, secure nesting areas, and easy-clean features designed into the structure, compare the project with a [purpose-built chicken coop](https://www.legacystructuresusa.com/chicken-coops) before you begin.
+
+This checklist does not replace local animal-care or building requirements. Use it to catch the main conversion tasks before bringing in your flock.
 ## Frequently Asked Questions
 **Can a metal shed truly be cool enough for chickens in the summer?**
 Yes, it absolutely can, but you have to be intentional about it. A plain metal box will get dangerously hot, so modifications are not optional. The most effective strategies are painting the roof white to reflect sunlight, installing plenty of vents and windows for cross-ventilation, and adding insulation like rigid foam board to the walls and ceiling. With these key steps, you can create a space that stays comfortable for your flock even on warm days.
