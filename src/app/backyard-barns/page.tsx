@@ -143,6 +143,59 @@ export default function BackyardBarnsPage() {
           </p>
         </FadeIn>
 
+        {/* Backyard Barn Style Comparison */}
+        <FadeIn>
+          <div className="border-b-[3px] border-[#1a3a5c] pb-10 mb-10">
+            <h2 className="page-content-heading">Compare Backyard Barn Styles</h2>
+            <p className="text-[#5a6c7e] leading-relaxed mb-8">
+              The best backyard barn depends on how much room you need, whether you want overhead storage, and how much customization you prefer. Use this quick comparison to narrow your choices.
+            </p>
+
+            <div className="overflow-x-auto mb-10">
+              <table className="w-full min-w-[760px] border-collapse text-left text-[#5a6c7e]">
+                <caption className="sr-only">Backyard barn style comparison</caption>
+                <thead>
+                  <tr className="border-b-2 border-[#1a3a5c] text-[#1a3a5c]">
+                    <th scope="col" className="p-3 font-bold">Style</th>
+                    <th scope="col" className="p-3 font-bold">Best fit</th>
+                    <th scope="col" className="p-3 font-bold">Storage and sizes</th>
+                    <th scope="col" className="p-3 font-bold">Customization</th>
+                    <th scope="col" className="p-3 font-bold">Warranty</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr className="border-b border-[#d9dee3] align-top">
+                    <th scope="row" className="p-3 font-bold text-[#1a3a5c]">Mini Barn</th>
+                    <td className="p-3">Straightforward storage for lawn equipment, tools, and seasonal items.</td>
+                    <td className="p-3">4-foot sidewalls; 8-, 10-, and 12-foot widths; sizes from 8x8 through 12x24.</td>
+                    <td className="p-3">T1-11 pressure-treated or LP Smart Panel siding; pressure-treated, painted, or polyurethane finishes.</td>
+                    <td className="p-3">5-year warranty on all buildings.</td>
+                  </tr>
+                  <tr className="border-b border-[#d9dee3] align-top">
+                    <th scope="row" className="p-3 font-bold text-[#1a3a5c]">Lofted Barn</th>
+                    <td className="p-3">Maximizing storage for holiday decorations, gardening supplies, and other items you want to keep off the floor.</td>
+                    <td className="p-3">6-foot-3-inch sidewalls; up to 8 feet of loft storage; 8-, 10-, and 12-foot widths; sizes from 8x8 through 12x24.</td>
+                    <td className="p-3">T1-11 pressure-treated or LP Smart Panel siding; pressure-treated, painted, or polyurethane finishes.</td>
+                    <td className="p-3">5-year warranty on all buildings.</td>
+                  </tr>
+                  <tr className="align-top">
+                    <th scope="row" className="p-3 font-bold text-[#1a3a5c]">Metal Lofted Barn</th>
+                    <td className="p-3">Budget-conscious storage with overhead loft space.</td>
+                    <td className="p-3">6-foot sidewalls; up to 8 feet of loft storage; 8-, 10-, and 12-foot widths; sizes from 8x8 through 12x28.</td>
+                    <td className="p-3">29-gauge metal siding; additional sidewall and roof colors available for an extra charge; modifications are more limited, and the building is not Engineer Certified.</td>
+                    <td className="p-3">5-year warranty on all buildings.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <h3 className="text-2xl font-bold text-[#1a3a5c] mb-3">Ready to Compare Your Options?</h3>
+            <p className="text-[#5a6c7e] leading-relaxed">
+              Use the <a href="https://orders.barnportal.com/myquote?dealerid=&dir=1&template=1" target="_blank" rel="noopener noreferrer" className="text-[#c0392b] underline">3D Shed Builder above</a> to explore sizes and options, download the <a href="#pricing-form" className="text-[#c0392b] underline">FREE Pricing Guide</a> for model details and payment examples, or request a free barn quote using the form above. You can also call Legacy Structures at <a href={`tel:${BRAND.phoneTel}`} className="text-[#c0392b] underline">{BRAND.phone}</a> with questions about a backyard barn.
+            </p>
+          </div>
+        </FadeIn>
+
         {/* Storage Shed Insulation Guidance */}
         <FadeIn>
           <div className="border-b-[3px] border-[#1a3a5c] pb-10 mb-10">
